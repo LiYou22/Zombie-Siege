@@ -1,2 +1,2 @@
 # Zombie-Siege
-A simple Zombie Escape Board Game
+A simple 2D retro-style game implemented in Java
